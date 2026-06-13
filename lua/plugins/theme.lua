@@ -1,0 +1,1 @@
+/home/tasin/.config/omarchy/current/theme/neovim.lua
